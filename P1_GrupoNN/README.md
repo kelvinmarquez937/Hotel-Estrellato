@@ -63,7 +63,7 @@ Más información: [Base de datos: Protección y Respaldo de datos](https://www.
 
 ## 5 · Soporte a usuarios
 
-**Responsable:** Kelvin Marquez(Anteriormente)
+**Responsable:** Sin responsable (anteriormente Kelvin Marquez)
 
 En esta seccion estara:  
 
