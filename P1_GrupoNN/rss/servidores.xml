@@ -4,10 +4,10 @@
  <channel>
  <title>ESTRELLATO · SERVIDORES</title>
  <link>https://hotelestrellato.com/servidores</link>
- <description>Novedades de la sección de Servidores</description>
+ <description>Novedades de la seccion de Servidores</description>
  <language>es</language>
  <item>
- <title>Arquitectura Cloud Híbrida con Edge Computing</title>
+ <title>Arquitectura Cloud Hibrida con Edge Computing</title>
  <link>https://hotelestrellato.com/servidores/1</link>
  <description>Migración de servidores principales a la nube con respaldo local</description>
  <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
@@ -15,7 +15,7 @@
   <item>
  <title>Segmentación de Red con VLAN y Arquitectura</title>
  <link>https://hotelestrellato.com/servidores/2</link>
- <description>Separación estricta del tráfico de red en redes virtuales independientes junto con verificación continua de identidad para proteger datos y dispositivos</description>
+ <description>Separaciin estricta del trafico de red en redes virtuales independientes junto con verificacion continua de identidad para proteger datos y dispositivos</description>
  <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
  </item>
   <item>
