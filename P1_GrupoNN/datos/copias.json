@@ -4,25 +4,25 @@
   "copias": [
     {
       "id": 1,
-      "contenido": "Gestión Hotelera",
+      "contenido": "gestion hotelera",
       "frecuencia": "diaria",
       "destino": "servidor"
     },
     {
       "id": 2,
-      "contenido": "Datos Financieros",
+      "contenido": "datos financieros",
       "frecuencia": "diaria",
       "destino": "servidor"
     },
     {
       "id": 3,
-      "contenido": "Control de Accesos y Seguridad",
+      "contenido": "control de accesos y seguridad",
       "frecuencia": "semanal",
       "destino": "servidor"
     },
     {
       "id": 4,
-      "contenido": "Recursos Humanos",
+      "contenido": "recursos humanos",
       "frecuencia": "mensual",
       "destino": "servidor"
     }
