@@ -21,7 +21,7 @@ Mas información : [Red del hotel Estrellato: problemas con conexiones](https://
 
 ## 2 · Servidores
 
-**Responsable:** Cristopher Cabezas
+**Responsable:** Kelvin Marquez (Anteriormente: Cristopher Cabezas)
 
 En esta sección estará:
 
@@ -63,7 +63,7 @@ Más información: [Base de datos: Protección y Respaldo de datos](https://www.
 
 ## 5 · Soporte a usuarios
 
-**Responsable:** Kelvin Marquez
+**Responsable:** Kelvin Marquez(Anteriormente)
 
 En esta seccion estara:  
 
@@ -92,5 +92,10 @@ Mas información : [Soporte a usuarios: atención al cliente](https://www.hotele
 | Inventario | Seguridad |Cristopher |Su parte |
 | Inventario | Copias de seguridad | Shomara |Su parte. |
 | Inventario | Soporte a usuarios |Sin responsable | |
+| Avisos RSS | Red |Iker | |
+| Avisos RSS | Servidores |Kelvin  | su parte |
+| Avisos RSS | Seguridad |Cristopher |Su parte |
+| Avisos RSS | Copias de seguridad | Shomara |Su parte. |
+| Avisos RSS | Soporte a usuarios |Sin responsable | |
 
 
