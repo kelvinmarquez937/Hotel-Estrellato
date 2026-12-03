@@ -7,23 +7,23 @@
         <description>Novedades de la sección SEGURIDAD</description>
         <language>es</language>
         <item>
-        <title>Autenticación multifactorial ya activado</title>
-        <link>https://hotelestrellato.com/seguridad/1</link>
-        <description>Se ha renovado el método de autenticación por uno multifactorial.</description>
-        <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+            <title>Autenticación multifactorial ya activado</title>
+            <link>https://hotelestrellato.com/seguridad/1</link>
+            <description>Se ha renovado el método de autenticación por uno multifactorial.</description>
+            <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
         </item>
 
         <item>
-        <title>El RBAC ya está operativo</title>
-        <link>https://hotelestrellato.com/seguridad/2</link>
-        <description>EL sistema gestor de usuarios vuelve a estar operativo.</description>
-        <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+            <title>El RBAC ya está operativo</title>
+            <link>https://hotelestrellato.com/seguridad/2</link>
+            <description>EL sistema gestor de usuarios vuelve a estar operativo.</description>
+            <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
         </item>
         <item>
-        <title>SIEM bajo pruebas.</title>
-        <link>https://hotelestrellato.com/seguridad/3</link>
-        <description>El software de control actual está bajo revision.</description>
-        <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+            <title>SIEM bajo pruebas.</title>
+            <link>https://hotelestrellato.com/seguridad/3</link>
+            <description>El software de control actual está bajo revision.</description>
+            <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
         </item>
     </channel>
 </rss>
