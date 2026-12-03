@@ -8,22 +8,22 @@
     <aut:fecha>2026-11-07</aut:fecha>
   </aut:firma>
   <copia id="1">
-    <contenido>Gestión Hotelera</contenido>
+    <contenido>gestion hotelera</contenido>
     <frecuencia>diaria</frecuencia>
     <destino>servidor</destino>
   </copia>
   <copia id="2">
-    <contenido>Datos Financieros</contenido>
+    <contenido>datos financieros</contenido>
     <frecuencia>diaria</frecuencia>
     <destino>servidor</destino>
   </copia>
   <copia id="3">
-    <contenido>Control de Accesos y Seguridad</contenido>
+    <contenido>control de accesos y seguridad</contenido>
     <frecuencia>semanal</frecuencia>
     <destino>servidor</destino>
   </copia>
   <copia id="4">
-    <contenido>Recursos Humanos</contenido>
+    <contenido>recursos humanos</contenido>
     <frecuencia>mensual</frecuencia>
     <destino>servidor</destino>
   </copia>
