@@ -8,7 +8,7 @@ apartado; el scrum master lo pega aquí.
 
 ## 1 · Red
 
-**Administrador de Redes: Iker Pulido** 
+**Administrador de Redes:** Iker Pulido (Anteriormente:Bryandel Olivarez)
 
 En esta sección estará:
 
