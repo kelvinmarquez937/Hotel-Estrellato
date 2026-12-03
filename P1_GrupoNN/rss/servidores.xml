@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de SERVIDORES · KELVIN MARQUEZ -->
+<rss version="2.0">
+ <channel>
+ <title>ESTRELLATO · SERVIDORES</title>
+ <link>https://hotelestrellato.com/servidores</link>
+ <description>Novedades de la sección de Servidores</description>
+ <language>es</language>
+ <item>
+ <title>Arquitectura Cloud Híbrida con Edge Computing</title>
+ <link>https://hotelestrellato.com/servidores/1</link>
+ <description>Migración de servidores principales a la nube con respaldo local</description>
+ <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+ </item>
+  <item>
+ <title>Segmentación de Red con VLAN y Arquitectura</title>
+ <link>https://hotelestrellato.com/servidores/2</link>
+ <description>Separación estricta del tráfico de red en redes virtuales independientes junto con verificación continua de identidad para proteger datos y dispositivos</description>
+ <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+ </item>
+  <item>
+ <title>Wi-Fi de Alta Densidad con Portal Cautivo y APIs en Tiempo Real</title>
+ <link>https://hotelestrellato.com/servidores/3</link>
+ <description>Optimización del Wi-Fi del hotel integrada con portal cautivo, CRM y APIs/Webhooks para conectar la red interna con servicios y canales digitales.</description>
+ <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+ </item>
+ </channel>
+</rss>
