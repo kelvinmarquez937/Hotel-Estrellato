@@ -82,16 +82,15 @@ Mas información : [Soporte a usuarios: atención al cliente](https://www.hotele
 
 | Sprint | Sección            | Persona  | Qué ha hecho |
 |--------|--------------------|----------|--------------|
-| 2 · README y avisos   |Red                 | Iker    |Su parte   |
-| 2 · README y avisos   |Servidores          | Todos    |          |
-| 2 · README y avisos   |Seguridad           |Cristopher|Su parte. |
-| 2 · README y avisos   |Copias de seguridad |Shomara   |Su parte. |
-| 2 · README y avisos   |Soporte a usuarios  |Kelvin    |Su parte. |
+| 2 · README y avisos|Red                 | Iker     |Su parte   |
+| 2 · README y avisos|Servidores          | Todos    |          |
+| 2 · README y avisos|Seguridad           |Cristopher|Su parte. |
+| 2 · README y avisos|Copias de seguridad |Shomara   |Su parte. |
+| 2 · README y avisos|Soporte a usuarios  |Kelvin    |Su parte. |
 | Inventario | Red |Iker |Su parte |
 | Inventario | Servidores |Kelvin  | su parte |
 | Inventario | Seguridad |Cristopher |Su parte |
 | Inventario | Copias de seguridad | Shomara |Su parte. |
-| Inventario | Soporte a usuarios |Sin responsable | |
 | Avisos RSS | Red |Iker | |
 | Avisos RSS | Servidores |Kelvin  | su parte |
 | Avisos RSS | Seguridad |Cristopher |Su parte |
