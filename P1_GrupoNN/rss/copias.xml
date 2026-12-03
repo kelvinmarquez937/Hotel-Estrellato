@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de Copias de Seguridad · Shomara Medina-->
+<rss version="2.0">
+ <channel>
+   <title>hotelestrellato · copias de seguridad</title>
+   <link>https://hotelestrellato.com/copiasdeseguridad</link>
+   <description>Novedades de la sección copias de seguridad</description>
+   <language>es</language>
+   <item>
+     <title>Actualización de Datos y Seguridad</title>
+     <link>https://hotelestrellato.com/copiasdeseguridad/1</link>
+     <description>Ingreso o modificación de nuevos datos al sistema</description>
+   </item>
+   <item>
+     <title>Incidencias Técnicas o Red</title>
+     <link>https://hotelestrellato.com/copiasdeseguridad/2</link>
+     <description>Interrupción en la copia de seguridad debido a un corte de luz e el hotel.</description>
+   </item>
+   <item>
+     <title>Novedades de Seguridad</title>
+     <link>https://hotelestrellato.com/copiasdeseguridad/3</link>
+     <description>Detección de un archivo sospechoso.</description>
+     <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+   </item>
+ </channel>
+</rss>
