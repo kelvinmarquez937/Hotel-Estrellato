@@ -1,76 +1,28 @@
-<!-- Sección Servidores · Kelvin MARQUEZ -->
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Estrellato · Servidores</title>
-    <style>
-        body { font-family: Arial, sans-serif; max-width: 760px; margin: 20px auto; }
-        header, nav, main, section, aside, footer {
-            position: relative; margin: 8px 0; padding: 30px 14px 10px; border: 3px solid;
-        }
-        header::before, nav::before, main::before, section::before,
-        aside::before, footer::before {
-            position: absolute; top: 4px; left: 8px; font: bold 14px monospace;
-        }
-        header  { background: #dbe4f7; border-color: #16213e; }
-        header::before  { content: "header"; color: #16213e; }
-        nav     { background: #fde9c4; border-color: #f5a623; }
-        nav::before     { content: "nav"; color: #9a5d00; }
-        main    { background: #ffffff; border-color: #6a7389; }
-        main::before    { content: "main"; color: #6a7389; }
-        section { background: #dff3e7; border-color: #2e9e5b; }
-        section::before { content: "section"; color: #1f6e3f; }
-        aside   { background: #f3e1f3; border-color: #9b4f9b; }
-        aside::before   { content: "aside"; color: #7a3a7a; }
-        footer  { background: #e6e8ee; border-color: #1d2433; }
-        footer::before  { content: "footer"; color: #1d2433; }
-        h1, h2 { margin: 4px 0; }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Servidores</h1>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="#inventario">Inventario</a></li>
-                <li><a href="#novedades">Novedades</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section>
-            <h2>Qué hacemos en esta página</h2>
-            <p>Estamos encargados de los servidores de este hotel, listos para registrar cada dato que sea de importancia y relevancia.</p>
-            <p><strong>Tenemos que registrar todo.</strong></p>
-
-            <h2>Inventario</h2>
-            <ul id="inventario">
-                <li class="destacado">Servidor habitaciones · Funcionando · Disponible</li>
-                <li>Servidor de seguridad · Funcionando · Disponible</li>
-                <li>Servidor del comedor · Avería · No disponible</li>
-                <li>Servidor del wifi · Funcionando · Disponible</li>
-            </ul>
-        </section>
-
-        <aside id="novedades">
-            <h2>Novedades</h2>
-            <p>Suscríbete a las novedades:
-            <a href="../rss/servidores.xml">canal RSS de Servidores</a></p>
-
-            <div class="galeria-servidores">
-                <img src="../img/servidores.jpeg" height="300" width="400" alt="Armario de servidores del hotel" />
-
-                <h3>Servidor comedor averiado</h3>
-                <p><img src="../img/servidor_averiado.jpg" height="300" width="400" alt="Detalle del servidor del comedor averiado" /></p>
-            </div>
-        </aside>
-    </main>
-
-    <footer>
-        <p>Estrellato · Redes · Kelvin Marquez</p>
-    </footer>
-</body>
-</html>
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de SERVIDORES · KELVIN MARQUEZ -->
+<rss version="2.0">
+ <channel>
+ <title>ESTRELLATO · SERVIDORES</title>
+ <link>https://hotelestrellato.com/servidores</link>
+ <description>Novedades de la seccion de Servidores</description>
+ <language>es</language>
+ <item>
+ <title>Arquitectura Cloud Hibrida con Edge Computing</title>
+ <link>https://hotelestrellato.com/servidores/1</link>
+ <description>Migración de servidores principales a la nube con respaldo local</description>
+ <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+ </item>
+  <item>
+ <title>Segmentación de Red con VLAN y Arquitectura</title>
+ <link>https://hotelestrellato.com/servidores/2</link>
+ <description>Separaciin estricta del trafico de red en redes virtuales independientes junto con verificacion continua de identidad para proteger datos y dispositivos</description>
+ <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+ </item>
+  <item>
+ <title>Wi-Fi de Alta Densidad con Portal Cautivo y APIs en Tiempo Real</title>
+ <link>https://hotelestrellato.com/servidores/3</link>
+ <description>Optimización del Wi-Fi del hotel integrada con portal cautivo, CRM y APIs/Webhooks para conectar la red interna con servicios y canales digitales.</description>
+ <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+ </item>
+ </channel>
+</rss>
