@@ -5,41 +5,75 @@
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
-    <title>Hotel Estrella To · Red</title>
+    <title>Hotel Estrellato · Red</title>
+    <style>
+  body { font-family: Arial, sans-serif; max-width: 760px; margin: 20px auto; }
+  header, nav, main, section, aside, footer {
+    position: relative; margin: 8px 0; padding: 30px 14px 10px; border: 3px solid; }
+  header::before, nav::before, main::before, section::before,
+  aside::before, footer::before {
+    position: absolute; top: 4px; left: 8px; font: bold 14px monospace; }
+  header  { background: #dbe4f7; border-color: #16213e; }
+  header::before  { content: "header"; color: #16213e; }
+  nav     { background: #fde9c4; border-color: #f5a623; }
+  nav::before     { content: "nav"; color: #9a5d00; }
+  main    { background: #ffffff; border-color: #6a7389; }
+  main::before    { content: "main"; color: #6a7389; }
+  section { background: #dff3e7; border-color: #2e9e5b; }
+  section::before { content: "section"; color: #1f6e3f; }
+  aside   { background: #f3e1f3; border-color: #9b4f9b; }
+  aside::before   { content: "aside"; color: #7a3a7a; }
+  footer  { background: #e6e8ee; border-color: #1d2433; }
+  footer::before  { content: "footer"; color: #1d2433; }
+  h1, h2 { margin: 4px 0; }
+  </style>
 </head>
 <body>
+    <header>
+        <h1>Red</h1>
+    </header>
+    <nav></nav>
+    <main>
+        <section>
+            <h2>¿QUE HACEMOS?</h2>
 
-    <h1>Red</h1>
+             <p>En esta sección nos encargamos de mantener y controlar
+             la infraestructura de red del hotel, incluyendo routers,
+             switches, puntos de acceso WiFi y firewalls.</p>
+             
+             <p><strong>Nuestro objetivo es garantizar una conexión
+             estable y segura en todo el hotel.</strong></p>
 
-    <p>En esta sección nos encargamos de mantener y controlar
-       la infraestructura de red del hotel, incluyendo routers,
-       switches, puntos de acceso WiFi y firewalls.
-       <strong>Nuestro objetivo es garantizar una conexión
-       estable y segura en todo el hotel.</strong></p>
+             <img src="../img/redes.jpg" height="250" width="400"
+                alt="Equipos de red, switches y firewall">
+        </section>
+        <section>
+            <h2>Inventario</h2>
 
-    <h2>Inventario</h2>
+            <ul id="inventario">
+                <li class="destacado">Router principal del hotel ·
+                 Cuarto de comunicaciones · operativo</li>
 
-    <ul id="inventario">
-        <li class="destacado">Router principal del hotel ·
-        Cuarto de comunicaciones · operativo</li>
+                 <li>Switch de recepcion ·
+                 Mostrador de recepcion · operativo</li>
 
-        <li>Switch de recepcion ·
-        Mostrador de recepcion · operativo</li>
+                 <li>Punto de acceso WiFi ·
+                 Planta de habitaciones · mantenimiento</li>
 
-        <li>Punto de acceso WiFi ·
-        Planta de habitaciones · mantenimiento</li>
+                 <li>Firewall de la red interna ·
+                 Cuarto de comunicaciones · operativo</li>
+            </ul>
+         </section>
+        <aside>
+            <h2>Novedades</h2>
 
-        <li>Firewall de la red interna ·
-        Cuarto de comunicaciones · operativo</li>
-    </ul>
-
-    <h2>Novedades</h2>
-
-    <p>Suscríbete a las novedades:
-       <a href="../rss/red.xml">canal RSS de Red</a></p>
-
-    <img src="../img/redes.jpg"
-         alt="Equipos de red, switches y cables organizados en un armario de comunicaciones">
+             <p>Suscríbete a las novedades:
+                <a href="../rss/red.xml">canal RSS de Red</a></p>
+        </aside>
+    </main>
+    <footer>
+         <p>Red - Iker Pulido Recio</p>
+    </footer>
 
 </body>
 </html>
