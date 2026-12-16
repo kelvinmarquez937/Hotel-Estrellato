@@ -1,0 +1,25 @@
+html
+├── head
+│   └── title
+└── body
+    ├── header
+    │   └── h1
+    ├── nav
+    │   └── a
+    ├── main
+    │   ├── section
+    │   │   ├── h2
+    │   │   ├── p
+    │   │   └── p
+    │   ├── section
+    │   │   ├── h2
+    │   │   └── ul
+    │   └── aside
+    │       ├── h2
+    │       ├── p
+    │       └── img
+    └── footer
+    -¿quién es el padre de tu "img"?
+        El padre es la etiqueta "aside".
+    -¿Qué hermanos tiene tu "nav" ?
+        "nav" tiene de hermanos a "header", "main" y "footer".
