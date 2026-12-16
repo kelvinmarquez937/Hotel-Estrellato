@@ -1,0 +1,11 @@
+Cambios realizados respecto a red.html:
+- He añadido el espacio de nombres XHTML en la etiqueta html:
+  xmlns="http://www.w3.org/1999/xhtml".
+- He escrito los nombres de las etiquetas y atributos en minúsculas.
+- He puesto entre comillas todos los valores de los atributos.
+- He cerrado el elemento vacío meta con />.
+- He cerrado el elemento vacío img con />.
+- He añadido la declaración XML al principio del documento.
+
+Error de Firefox la primera vez:
+-No me dio ningún error
