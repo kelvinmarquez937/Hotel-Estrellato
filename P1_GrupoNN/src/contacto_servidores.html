@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrellato · Contacto y ubicación</title>
+</head>
+<body>
+    <header>
+        <h1><p>Hotel Estrellato</p></h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../secciones/servidores.html">Inicio</a></li>
+                <li><a href="contacto_servidores.html">Contacto y ubicación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contacto y ubicación</h1>
+
+        <h2>Horario de atención</h2>
+        <table>
+            <caption>Horario del servicio técnico y recepción</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Día</th>
+                    <th scope="col">Horario</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lunes a viernes</td>
+                    <td>08:00 a 20:00</td>
+                </tr>
+                <tr>
+                    <td>Sábados y domingos</td>
+                    <td>10:00 a 14:00</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Datos de contacto</h2>
+        <ul>
+            <li>Correo: soporte@estrellato.es</li>
+            <li>Teléfono: 900 123 456</li>
+        </ul>
+
+        <h2>Escríbenos</h2>
+        <form action="#" method="post">
+            <p>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </p>
+            <p>
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo" required>
+            </p>
+            <p>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </p>
+            <p>
+                <button type="submit">Enviar</button>
+            </p>
+        </form>
+
+        <h2>Ubicación</h2>
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-3.71%2C40.41%2C-3.69%2C40.42&amp;layer=mapnik"
+            width="400"
+            height="260"
+            title="Mapa de ubicación del hotel en OpenStreetMap"></iframe>
+    </main>
+
+    <footer>
+        <p>Estrellato · Contacto y ubicación · Servidores</p>
+    </footer>
+</body>
+</html>

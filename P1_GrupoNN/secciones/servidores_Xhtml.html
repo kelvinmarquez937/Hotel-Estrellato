@@ -27,6 +27,11 @@
         footer  { background: #e6e8ee; border-color: #1d2433; }
         footer::before  { content: "footer"; color: #1d2433; }
         h1, h2 { margin: 4px 0; }
+        table { width: 100%; border-collapse: collapse; margin-top: 8px; background: #ffffff; }
+        caption { font-weight: bold; margin-bottom: 6px; text-align: left; }
+        th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+        th { background: #eef2f7; }
+        iframe { max-width: 100%; border: 1px solid #999; margin-top: 8px; }
     </style>
 </head>
 <body>
@@ -35,7 +40,9 @@
         <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="#inventario">Inventario</a></li>
+                <li><a href="#horario">Horario</a></li>
                 <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
             </ul>
         </nav>
     </header>
@@ -53,6 +60,27 @@
                 <li>Servidor del comedor · Avería · No disponible</li>
                 <li>Servidor del wifi · Funcionando · Disponible</li>
             </ul>
+
+            <h2 id="horario">Horario de atención y mantenimiento</h2>
+            <table>
+                <caption>Horario del servicio de servidores del hotel</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Día</th>
+                        <th scope="col">Horario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lunes a viernes</td>
+                        <td>08:00 a 20:00</td>
+                    </tr>
+                    <tr>
+                        <td>Sábados y domingos</td>
+                        <td>10:00 a 14:00</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
         <aside id="novedades">
@@ -66,6 +94,14 @@
                 <h3>Servidor comedor averiado</h3>
                 <p><img src="../img/servidor_averiado.jpg" height="300" width="400" alt="Detalle del servidor del comedor averiado" /></p>
             </div>
+
+            <h3 id="ubicacion">Ubicación del hotel</h3>
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-3.71%2C40.41%2C-3.69%2C40.42&amp;layer=mapnik"
+                width="400"
+                height="260"
+                title="Mapa de ubicación del hotel en OpenStreetMap">
+            </iframe>
         </aside>
     </main>
 
