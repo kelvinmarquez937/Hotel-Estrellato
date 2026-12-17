@@ -1,8 +1,0 @@
-Cambios realizados al pasar de html a xhtml:
--He añadido el espacio de nombres en la etiqueta html (línea 3).
--He añadido "/" al final de la etiqueta "meta" en la línea 5.
--He modificado la otra etiqueta vacía "meta" de la misma forma (línea 7).
--He moodificado la etiqueta vacía "img" añadiendo "/" al final (línea 36).
-
-Errores encontrados al inspeccionar:
--No se encontraron errores.
