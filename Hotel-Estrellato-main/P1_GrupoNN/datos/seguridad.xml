@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sección Seguridad ·  CRISTOPHER CABEZAS ROCHA -->
+<inventario xmlns="https://hotelestrellato.com/inventario"
+            xmlns:aut="https://lmsgi.example/autoria"
+            seccion="Seguridad">
+  <aut:firma>
+    <aut:nombre>CRISTOPHER CABEZAS ROCHA</aut:nombre>
+    <aut:fecha>2026-11-07</aut:fecha>
+  </aut:firma>
+  <elemento id="1">
+    <nombre>Herramienta de auntenticacion de usuarios</nombre>
+    <tipo>autenticacion multifactorial</tipo>
+    <estado>activo</estado>
+  </elemento>
+  <elemento id="2">
+    <nombre>Sistema gestor de usuarios</nombre>
+    <tipo>RBAC</tipo>
+    <estado>activo</estado>
+  </elemento>
+  <elemento id="3">
+   <nombre>Software de control</nombre>  
+    <tipo>SIEM</tipo>
+    <estado>en pruebas</estado>
+  </elemento>
+  <elemento id="4">
+    <nombre>Sistema de cortafuegos para transacciones</nombre>
+    <tipo>WAF</tipo>
+    <estado>activo</estado>
+  </elemento>
+</inventario>

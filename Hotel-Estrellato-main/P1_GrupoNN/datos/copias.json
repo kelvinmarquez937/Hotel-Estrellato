@@ -1,0 +1,30 @@
+{
+  "seccion": "Copias de seguridad",
+  "responsable": "Shomara Medina",
+  "copias": [
+    {
+      "id": 1,
+      "contenido": "gestion hotelera",
+      "frecuencia": "diaria",
+      "destino": "servidor"
+    },
+    {
+      "id": 2,
+      "contenido": "datos financieros",
+      "frecuencia": "diaria",
+      "destino": "servidor"
+    },
+    {
+      "id": 3,
+      "contenido": "control de accesos y seguridad",
+      "frecuencia": "semanal",
+      "destino": "servidor"
+    },
+    {
+      "id": 4,
+      "contenido": "recursos humanos",
+      "frecuencia": "mensual",
+      "destino": "servidor"
+    }
+  ]
+}

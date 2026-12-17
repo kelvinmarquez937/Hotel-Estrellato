@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sección Copias de seguridad · Shomara Medina -->
+<inventario xmlns="https://hotelestrellato.com/inventario"
+            xmlns:aut="https://lmsgi.example/autoria"
+            seccion="Copias de seguridad">
+  <aut:firma>
+    <aut:nombre>Shomara Medina</aut:nombre>
+    <aut:fecha>2026-11-07</aut:fecha>
+  </aut:firma>
+  <copia id="1">
+    <contenido>gestion hotelera</contenido>
+    <frecuencia>diaria</frecuencia>
+    <destino>servidor</destino>
+  </copia>
+  <copia id="2">
+    <contenido>datos financieros</contenido>
+    <frecuencia>diaria</frecuencia>
+    <destino>servidor</destino>
+  </copia>
+  <copia id="3">
+    <contenido>control de accesos y seguridad</contenido>
+    <frecuencia>semanal</frecuencia>
+    <destino>servidor</destino>
+  </copia>
+  <copia id="4">
+    <contenido>recursos humanos</contenido>
+    <frecuencia>mensual</frecuencia>
+    <destino>servidor</destino>
+  </copia>
+</inventario>

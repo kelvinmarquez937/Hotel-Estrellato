@@ -1,0 +1,4 @@
+- Añadimos el espacio de nombres de XHTML: xmlns="http://www.w3.org/1999/xhtml".
+- Cerramos todos los elementos vacíos ( meta , img …) terminan en /> .
+
+- al inicio me dio error por no cerrar las etiquetas vacias.

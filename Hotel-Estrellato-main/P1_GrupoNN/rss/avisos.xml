@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Avisos del CPD de estrellato</title>
+    <link>http://www.hotelestrellato.es/avisos.html</link>
+    <description>Avisos del departamento de sistemas del hotel Estrellato</description>
+    <language>es</language>
+
+    <!-- 1 · Redes · Iker Pulido -->
+    <item>
+    <title>Actualización del servidor de reservas</title>
+    <link>http://www.hotelestrellato.es/avisos/avisos-actualizaciones.html</link>
+    <description>El sistema de reservas online estará temporalmente fuera de servicio durante la actualización programada.</description>
+    <pubDate>Thu, 08 Oct 2026 20:00:00 +0200</pubDate>
+</item>
+
+     <!-- 2 · Servidores · Kelvin Marquez(anteriormente Cristopher Cabezas) -->
+    <item>
+      <title>Servidor saturado</title>
+      <link>http://www.hotelestrellato.es/avisos/avisos-cola.html</link>
+      <description>Hay muchas solicitudes a la vez. Su solicitud está en cola.</description>
+      <pubDate>Thu, 08 Oct 2026 18:00:00 +0200</pubDate>
+    </item>
+
+    <!-- 3 · Seguridad · Cristopher Cabezas -->
+    <item>
+      <title>Como evitar transacciones fraudulentas</title>
+      <link>http://www.hotelestrellato.es/avisos/avisos-prevencion.html</link>
+      <description>A la hora de hacer transacciones en nuestra página, siempre siga las instrucciones
+	   y no acceda a sitios web de terceros que no estén asociados con nuestra página oficial. En caso de dudas,
+	   siempre puede preguntarnos en nuestro apartado de atención al cliente.</description>
+      <pubDate>Thu, 08 Oct 2026 18:00:00 +0200</pubDate>
+    </item>
+
+
+    <!-- 4 · Copias de seguridad · Shomara Medina  -->
+    <item>
+      <title> Recuperación de datos </title>
+      <link>http://www.hotelestrellato.es/avisos/avisos-respaldos.html</link>
+      <description>Sábado a las 07:00 hrs a 07:30 hrs estaremos sicronizando los datos de la empresa. </description>
+      <pubDate>Thu, 08 Oct 2026 18:00:00 +0200</pubDate>
+    </item>
+
+	  
+    <!-- 5 . Soporte a usuarios . Sin responsable(anteriormente Kelvin Marquez) -->
+	<item>
+      <title>Check-out habitación 331</title>
+      <link>http://www.hotelestrellato.es/avisos/avisos-servicios.html</link>
+      <description>Salida de la habitación, enviado a conserje para su acondicionamiento, tiempo estimado: 30 minutos.</description>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 +0200</pubDate>
+    </item>
+
+  </channel>
+</rss>

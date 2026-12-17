@@ -1,0 +1,40 @@
+Árbol DOM de la página Red
+
+html
+├── head
+│   ├── meta
+│   ├── meta
+│   ├── title
+│   └── style
+└── body
+    ├── header
+    │   ├── h1
+    │   └── p
+    ├── nav
+    │   └── a
+    ├── main
+    │   ├── section
+    │   │   ├── h2
+    │   │   ├── p
+    │   │   ├── p
+    │   │   └── img
+    │   ├── section
+    │   │   ├── h2
+    │   │   └── ul
+    │   └── aside
+    │       ├── h2
+    │       └── p
+    │           └── a
+    └── footer
+        └── p
+
+
+Preguntas:
+
+1. ¿Quién es el padre de tu img?
+El padre de mi img es el primer section, el que está dentro de main y contiene
+el apartado "¿QUE HACEMOS?".
+
+2. ¿Qué hermanos tiene tu nav?
+Los hermanos de nav son header, main y footer, porque todos ellos están
+dentro de body.

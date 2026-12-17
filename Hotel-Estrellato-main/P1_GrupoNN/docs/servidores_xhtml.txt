@@ -1,0 +1,9 @@
+Cambios respecto a mi archivo .html:
+- Añadido xmlns="http://www.w3.org/1999/xhtml" en la etiqueta html.
+- Cerrada la etiqueta vacía meta charset con />.
+- Cerrada la etiqueta vacía meta viewport con />.
+- Cerrada la etiqueta vacía img de servidores.jpeg con />.
+- Cerrada la etiqueta vacía img de servidor_averiado.jpg con />.
+
+Error que me dio Firefox la primera vez:
+- Ninguno

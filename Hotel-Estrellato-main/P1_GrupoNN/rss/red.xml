@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de Red · Iker Pulido -->
+<rss version="2.0">
+    <channel>
+        <title>Hotel Estrella To · Red</title>
+        <link>https://hotelestrellato.com/red</link>
+        <description>Novedades de la sección de Red del Hotel Estrella To</description>
+        <language>es</language>
+
+        <item>
+            <title>Router principal del hotel operativo</title>
+            <link>https://hotelestrellato.com/red/1</link>
+            <description>El router principal del hotel, situado en el cuarto de comunicaciones, continúa funcionando correctamente.</description>
+            <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+        </item>
+
+        <item>
+            <title>Punto de acceso WiFi en mantenimiento</title>
+            <link>https://hotelestrellato.com/red/2</link>
+            <description>El punto de acceso WiFi de la planta de habitaciones se encuentra en mantenimiento para solucionar una incidencia de conexión.</description>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+        </item>
+
+        <item>
+            <title>Nuevo switch en recepción</title>
+            <link>https://hotelestrellato.com/red/3</link>
+            <description>Se ha instalado un nuevo switch en el mostrador de recepción para mejorar las conexiones de los equipos.</description>
+            <pubDate>Thu, 03 Dec 2026 15:00:00 +0100</pubDate>
+        </item>
+
+    </channel>
+</rss>
